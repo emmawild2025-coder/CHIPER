@@ -1,0 +1,40 @@
+{
+  "narrator": {
+    "voice": "bm_george",
+    "speed": 1.09
+  },
+  "lines": [
+    {
+      "text": "On Christmas Eve, nineteen seventy-one,",
+      "gap": 0.08
+    },
+    {
+      "text": "seventeen-year-old Juliane fell two miles into the Amazon.",
+      "gap": 0.24
+    },
+    {
+      "text": "No parachute.",
+      "gap": 0.42
+    },
+    {
+      "text": "She woke up on the jungle floor.",
+      "gap": 0.18
+    },
+    {
+      "text": "Of ninety-two people on board, only she survived.",
+      "gap": 0.22
+    },
+    {
+      "text": "Then she remembered her father's advice.",
+      "gap": 0.21
+    },
+    {
+      "text": "Follow running water.",
+      "gap": 0.45
+    },
+    {
+      "text": "Eleven days later, loggers found her.",
+      "gap": 0.5
+    }
+  ]
+}
